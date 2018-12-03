@@ -25,5 +25,5 @@ https://github.com/google/material-design-lite
 
 활동중 문제  
 외국인학생과 소통문제  
-외국인학생 두명이 아직도 팀에 들어오지
+외국인학생 두명이 아직도 팀에 들어오지않음
 
