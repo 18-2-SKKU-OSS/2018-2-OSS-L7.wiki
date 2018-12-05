@@ -30,7 +30,7 @@ https://github.com/google/material-design-lite
 * * *
 
 ### 12월 3일
-한성주-> README 한국어 번역 완료  
+한성주-> README 한국어 번역 완료, 참고용으로 material design lite의 링크를 제공함
 손석규-> github page 초기 작성
 
 * * *
