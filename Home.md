@@ -27,9 +27,13 @@ https://github.com/google/material-design-lite
 외국인학생과 소통문제  
 외국인학생 두명이 아직도 팀에 들어오지않음
 
+* * *
+
 ### 12월 3일
 한성주-> README 한국어 번역 완료
 손석규-> github page 초기 작성
+
+* * *
 
 ### 12월 4일
 한성주 -> wiki 업데이트 
