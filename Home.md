@@ -45,3 +45,8 @@ https://github.com/google/material-design-lite
 서원빈 -> CONTRIBUTING 한국어 번역 완료, wiki 업데이트   
 손석규 -> src/INTRODUCTION.md 한국어 번역 완료  
 한성주 -> index.md 한국어 번역완료
+
+* * *
+
+### 12월 7일
+한성주 -> showcase.md 한국어 번역완료
