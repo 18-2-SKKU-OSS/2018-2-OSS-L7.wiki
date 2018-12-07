@@ -50,4 +50,4 @@ https://github.com/google/material-design-lite
 
 ### 12월 7일
 한성주 -> showcase.md 한국어 번역완료
-손석규 -> src/badge/README.md 한국어 번역완료
+손석규 -> src/badge/README.md 한국어 번역 완료
