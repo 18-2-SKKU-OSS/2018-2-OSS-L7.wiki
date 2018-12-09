@@ -60,5 +60,5 @@ https://github.com/google/material-design-lite
 * * *
 
 ### 12월 9일
-한성주 -> docs/_pages/temaplet 한국어 번역 완료
+한성주 -> docs/_pages/temaplet 한국어 번역 완료   
 서원빈 -> src/list/README.md 한국어 번역 완료, wiki 업데이트
