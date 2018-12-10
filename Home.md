@@ -37,7 +37,7 @@ https://github.com/google/material-design-lite
 
 ### 12월 4일
 한성주 -> wiki 업데이트   
-손석규 -> github page 작성
+손석규 -> github page 작성 (slate theme 적용)
 
 * * *
 
