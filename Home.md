@@ -71,5 +71,6 @@ https://github.com/google/material-design-lite
 * * *
 
 ### 12월 10일
+손석규 -> src/button/README.md 한국어 번역 완료  
 서원빈 -> src/shadow/README.md 한국어 번역 완료  
 손석규 -> src/card/README.md 한국어 번역 완료
