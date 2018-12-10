@@ -57,7 +57,8 @@ https://github.com/google/material-design-lite
 * * *
 
 ### 12월 8일
-서원빈 -> templates/android-dot-com/README.md 한국어 번역 완료, 브랜치 문제 해결
+서원빈 -> templates/android-dot-com/README.md 한국어 번역 완료, 브랜치 문제 해결  
+한성주 -> github page 내용작성
 
 * * *
 
